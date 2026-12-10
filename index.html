@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#28000f">
+<meta name="description" content="ELYSIAN — авторское портфолио графического дизайна, оформления и визуальных концепций.">
+<title>ELYSIAN — Visual Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+:root{--paper:#eee4e7;--rose:#a98291;--wine:#50001f;--deep:#28000f;--ink:#21171b;--muted:#77666d;--line:rgba(40,0,15,.2);--serif:'Cormorant Garamond',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--deep);font-family:var(--sans);font-weight:300}a{color:inherit;text-decoration:none}button{font:inherit}.grain{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+header{height:78px;padding:0 5vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:absolute;top:0;left:0;right:0;z-index:3;color:var(--paper)}
+.logo{font-family:var(--serif);font-size:27px;letter-spacing:.16em}.nav{display:flex;gap:34px;font-size:10px;letter-spacing:.18em;text-transform:uppercase}.nav a{opacity:.78;transition:.25s}.nav a:hover{opacity:1;color:#d9b8c4}.menu{display:none;background:none;border:0;color:inherit;font-size:22px}
+.hero{min-height:760px;height:100svh;max-height:980px;background:linear-gradient(90deg,rgba(20,5,11,.82),rgba(40,0,15,.32)),linear-gradient(0deg,rgba(40,0,15,.62),transparent 50%),url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=2200&q=85') center/cover;display:flex;align-items:center;position:relative;color:var(--paper);padding:130px 10vw 90px}
+.hero:after{content:'✝';position:absolute;right:12%;top:18%;font-family:var(--serif);font-size:clamp(130px,24vw,330px);font-weight:300;color:rgba(238,228,231,.13);line-height:1}
+.hero-inner{position:relative;z-index:1;max-width:900px}.eyebrow{font-size:10px;letter-spacing:.35em;text-transform:uppercase;color:#d4b9c3}.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(82px,15vw,210px);line-height:.72;letter-spacing:-.055em;margin:35px 0 32px}.hero h1 em{font-weight:400;color:#c69eae}.hero p{max-width:390px;font-size:13px;line-height:1.9;color:#e4d8dc;margin:0 0 34px}.outline-link{display:inline-flex;align-items:center;gap:22px;border:1px solid rgba(238,228,231,.6);padding:15px 20px;font-size:9px;letter-spacing:.22em;text-transform:uppercase;transition:.3s}.outline-link:hover{background:var(--paper);color:var(--deep)}
+.hero-mark{position:absolute;bottom:38px;right:5vw;font-family:var(--serif);font-size:13px;letter-spacing:.18em;color:#d6c1c8}
+section{padding:110px 8vw}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:55px;gap:25px}.kicker{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:var(--wine)}h2{font-family:var(--serif);font-weight:400;font-size:clamp(48px,7vw,92px);line-height:.9;margin:15px 0 0;letter-spacing:-.035em}.section-note{max-width:230px;font-size:11px;line-height:1.8;color:var(--muted)}
+.about{display:grid;grid-template-columns:1.05fr .95fr;gap:9vw;align-items:center;background:#e7dadd}.about-symbol{min-height:410px;background:linear-gradient(145deg,rgba(40,0,15,.12),rgba(40,0,15,.55)),url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=80') center/cover;display:grid;place-items:center;color:#eee4e7}.about-symbol span{font-family:var(--serif);font-size:150px;opacity:.85}.about-copy p{font-size:13px;line-height:2;color:#65525a;max-width:470px}.about-copy .big-quote{font-family:var(--serif);font-size:35px;line-height:1.15;color:var(--wine);margin:30px 0}
+.portfolio{background:var(--paper)}.filters{display:flex;gap:10px;flex-wrap:wrap;margin:-15px 0 35px}.filter{border:1px solid var(--line);background:transparent;color:var(--deep);padding:10px 16px;font-size:9px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}.filter.active,.filter:hover{background:var(--deep);color:var(--paper)}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px 28px}.work{cursor:pointer}.work:nth-child(even){margin-top:90px}.work-art{height:390px;position:relative;overflow:hidden;background:var(--rose)}.work:nth-child(2) .work-art{height:310px}.work:nth-child(3) .work-art{height:330px}.work:nth-child(4) .work-art{height:420px}.art-one{background:linear-gradient(145deg,rgba(40,0,15,.1),rgba(40,0,15,.5)),url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1000&q=85') center/cover}.art-two{background:linear-gradient(135deg,#a98291,#50001f);display:grid;place-items:center}.art-two:after{content:'✳';font-family:var(--serif);font-size:190px;color:#eee4e7;opacity:.85}.art-three{background:linear-gradient(0deg,rgba(40,0,15,.4),rgba(40,0,15,.08)),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85') center/cover}.art-four{background:linear-gradient(145deg,#d9c8cd,#a98291);display:grid;place-items:center}.art-four:after{content:'ELYSIAN';font-family:var(--serif);font-size:clamp(35px,6vw,75px);letter-spacing:.12em;color:var(--deep);border-top:1px solid var(--deep);border-bottom:1px solid var(--deep);padding:20px 0}
+.work-art:before{content:'VIEW PROJECT ↗';position:absolute;bottom:18px;right:18px;background:var(--paper);color:var(--deep);padding:12px 15px;font-size:8px;letter-spacing:.18em;opacity:0;transform:translateY(8px);transition:.3s}.work:hover .work-art:before{opacity:1;transform:none}.work-meta{display:flex;justify-content:space-between;gap:12px;padding-top:16px;border-top:1px solid var(--line);margin-top:12px}.work-title{font-family:var(--serif);font-size:27px}.work-type{font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);padding-top:8px}
+.statement{background:var(--deep);color:var(--paper);text-align:center;position:relative;overflow:hidden}.statement:before,.statement:after{content:'✝';position:absolute;font-family:var(--serif);font-size:230px;color:rgba(238,228,231,.06);top:50%;transform:translateY(-50%)}.statement:before{left:5%}.statement:after{right:5%}.statement h2{max-width:900px;margin:25px auto;font-size:clamp(45px,8vw,100px)}.statement p{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#c9aab7}
+.contact{background:#e7dadd;display:grid;grid-template-columns:1fr 1fr;gap:8vw}.contact h2{font-size:clamp(60px,10vw,130px)}.contact-info{align-self:end}.contact-info p{font-size:12px;line-height:1.9;color:var(--muted);max-width:350px}.contact-link{display:inline-block;font-family:var(--serif);font-size:28px;border-bottom:1px solid var(--wine);padding:8px 0;margin-top:18px}
+footer{background:var(--deep);color:#d9c4cc;padding:28px 5vw;display:flex;justify-content:space-between;gap:20px;font-size:9px;letter-spacing:.16em;text-transform:uppercase}.footer-logo{font-family:var(--serif);font-size:20px;letter-spacing:.2em}
+.modal{position:fixed;inset:0;background:rgba(20,0,8,.92);z-index:10;display:none;place-items:center;padding:24px}.modal.open{display:grid}.modal-box{max-width:700px;width:100%;color:var(--paper);position:relative}.modal-box h3{font:400 54px var(--serif);margin:20px 0 8px}.modal-box p{font-size:12px;line-height:1.9;color:#d8c4cb}.close{position:absolute;right:0;top:0;background:none;border:1px solid #d8c4cb;color:var(--paper);padding:10px 14px;cursor:pointer}
+@media(max-width:700px){header{height:65px;padding:0 6vw}.nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--deep);padding:24px 6vw;flex-direction:column;gap:22px}.nav.open{display:flex}.menu{display:block}.hero{min-height:690px;padding:110px 7vw 80px}.hero h1{font-size:clamp(76px,22vw,140px)}.hero:after{right:4%;top:26%}section{padding:78px 7vw}.section-head{display:block;margin-bottom:38px}.section-note{margin-top:22px}.about,.contact{grid-template-columns:1fr;gap:38px}.about-symbol{min-height:300px}.grid{grid-template-columns:1fr;gap:42px}.work:nth-child(even){margin-top:0}.work-art,.work:nth-child(n) .work-art{height:330px}.statement:before{left:-12%;font-size:150px}.statement:after{right:-12%;font-size:150px}footer{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<header>
+  <a class="logo" href="#home">ELYSIAN</a>
+  <nav class="nav" id="nav"><a href="#portfolio">Gallery</a><a href="#about">About</a><a href="#contact">Contacts</a></nav>
+  <button class="menu" id="menu" aria-label="Открыть меню">☰</button>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="eyebrow">Independent visual design portfolio · 2026</div>
+      <h1>ELYSI<span>AN</span></h1>
+      <p>Visual worlds shaped with intention. Graphic design, art direction and digital aesthetics — created to leave an impression.</p>
+      <a class="outline-link" href="#portfolio">Explore the archive <span>↗</span></a>
+    </div>
+    <div class="hero-mark">A STUDY IN FORM & FEELING — № 001</div>
+  </section>
+  <section class="about" id="about">
+    <div class="about-symbol"><span>✝</span></div>
+    <div class="about-copy">
+      <div class="kicker">01 / The author</div>
+      <h2>Beyond the<br><em>ordinary.</em></h2>
+      <p class="big-quote">“Every visual has a feeling. Every detail has a reason.”</p>
+      <p>ELYSIAN is a personal archive of visual experiments, graphic design and carefully composed aesthetics. A space for concepts, identities and images where atmosphere matters as much as form.</p>
+      <a class="outline-link" style="border-color:var(--wine);color:var(--wine)" href="#contact">Get in touch <span>↗</span></a>
+    </div>
+  </section>
+  <section class="portfolio" id="portfolio">
+    <div class="section-head"><div><div class="kicker">02 / Selected works</div><h2>Visual <em>archive.</em></h2></div><p class="section-note">A selection of visual studies, identities and creative experiments. Replace these sample cards with your own work.</p></div>
+    <div class="filters">
+      <button class="filter active" data-filter="all">All works</button><button class="filter" data-filter="identity">Identity</button><button class="filter" data-filter="visuals">Visuals</button><button class="filter" data-filter="editorial">Editorial</button>
+    </div>
+    <div class="grid">
+      <article class="work" data-category="editorial" data-title="Nocturne" data-desc="An editorial visual study exploring contrast, silhouette and atmosphere. Replace this description with the story behind your project."><div class="work-art art-one"></div><div class="work-meta"><span class="work-title">Nocturne</span><span class="work-type">Editorial / 001</span></div></article>
+      <article class="work" data-category="identity" data-title="Sacred Form" data-desc="A visual identity experiment built around symbolism, geometry and a restrained burgundy palette."><div class="work-art art-two"></div><div class="work-meta"><span class="work-title">Sacred Form</span><span class="work-type">Identity / 002</span></div></article>
+      <article class="work" data-category="visuals" data-title="Afterglow" data-desc="A visual composition focused on mood, light and the poetry of a single frame."><div class="work-art art-three"></div><div class="work-meta"><span class="work-title">Afterglow</span><span class="work-type">Visuals / 003</span></div></article>
+      <article class="work" data-category="identity" data-title="Elysian Studies" data-desc="Typography and art direction studies for the ELYSIAN visual universe."><div class="work-art art-four"></div><div class="work-meta"><span class="work-title">Elysian Studies</span><span class="work-type">Typography / 004</span></div></article>
+    </div>
+  </section>
+  <section class="statement"><div class="kicker" style="color:#c9aab7">A visual philosophy</div><h2>Beauty lives in the <em>details.</em></h2><p>Form · Symbol · Atmosphere · Intention</p></section>
+  <section class="contact" id="contact">
+    <div><div class="kicker">03 / Contact</div><h2>Let’s create<br><em>something.</em></h2></div>
+    <div class="contact-info"><p>For collaborations, commissions and creative conversations. Add your preferred contact details below.</p><a class="contact-link" href="https://t.me/" target="_blank" rel="noreferrer">Telegram ↗</a><p style="margin-top:28px">Instagram · Behance · Email<br><small>Edit these links in the website file.</small></p></div>
+  </section>
+</main>
+<footer><span class="footer-logo">ELYSIAN</span><span>Independent visual design archive</span><span>© 2026 — All rights reserved</span></footer>
+<div class="modal" id="modal"><div class="modal-box"><button class="close" id="close">Close ×</button><div class="kicker">Project details</div><h3 id="modalTitle"></h3><p id="modalDesc"></p></div></div>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.work').forEach(card=>card.style.display=btn.dataset.filter==='all'||card.dataset.category===btn.dataset.filter?'block':'none')}));
+const modal=document.getElementById('modal');
+document.querySelectorAll('.work').forEach(card=>card.addEventListener('click',()=>{document.getElementById('modalTitle').textContent=card.dataset.title;document.getElementById('modalDesc').textContent=card.dataset.desc;modal.classList.add('open')}));
+document.getElementById('close').addEventListener('click',()=>modal.classList.remove('open'));
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('open')});
+</script>
+</body>
+</html>
