@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171315">
+  <meta name="description" content="ELYSIAN — портфолио графического дизайна, визуальных концепций и цифрового искусства.">
+  <title>ELYSIAN — Портфолио</title>
+  <style>
+    :root{--bg:#171315;--paper:#eee7df;--muted:#b8aaa5;--line:#514449;--accent:#c7a9a0}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--paper);font-family:Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .top{position:absolute;z-index:2;top:0;left:0;width:100%;padding:27px 6vw;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff24}
+    .brand{font-family:Georgia,serif;font-size:25px;letter-spacing:.2em}
+    .nav{display:flex;gap:28px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#e2d6d0}.nav a{transition:color .2s}.nav a:hover{color:var(--accent)}
+    .hero{min-height:790px;height:100svh;max-height:1000px;position:relative;display:flex;align-items:flex-end;padding:130px 8vw 100px;overflow:hidden;background:linear-gradient(90deg,#1b1112dd,#1b111266),linear-gradient(0deg,#1b1112 0%,transparent 70%),url('work-02.png') center 35%/cover}
+    .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#171315 0%,transparent 50%);pointer-events:none}
+    .hero-content{position:relative;z-index:1;max-width:800px}
+    .eyebrow{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#d4bbb2;line-height:1.9}
+    h1{font:clamp(72px,14vw,180px)/.85 Georgia,serif;font-weight:400;letter-spacing:-.055em;margin:28px 0}
+    .intro{max-width:590px;color:#e2d8d4;font-size:clamp(15px,2vw,19px);line-height:1.8}
+    .cta{display:inline-block;margin-top:30px;padding:18px 27px;border:1px solid #c9b7b1;font-size:10px;letter-spacing:.23em;text-transform:uppercase;transition:.2s}
+    .cta:hover{background:#eee7df;color:#171315}
+    section{padding:95px 8vw}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:38px}
+    .kicker{font-size:10px;letter-spacing:.3em;color:var(--accent);text-transform:uppercase}
+    h2{font:clamp(38px,6vw,70px)/1 Georgia,serif;font-weight:400;margin:13px 0 0}
+    .count{color:var(--muted);font:14px Georgia,serif}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 24px}
+    .work{min-width:0}
+    .thumb{overflow:hidden;background:#292124;aspect-ratio:1/1}
+    .work:nth-child(1) .thumb,.work:nth-child(2) .thumb,.work:nth-child(4) .thumb{aspect-ratio:3/4}
+    .thumb img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .55s;filter:saturate(.9)}
+    .work:hover .thumb img{transform:scale(1.035)}
+    .work-meta{display:flex;justify-content:space-between;gap:12px;padding-top:14px;border-top:1px solid var(--line);margin-top:13px}
+    .work-title{font:22px Georgia,serif}
+    .work-type{font-size:9px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;text-align:right;padding-top:5px}
+    .about{background:#211a1c;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+    .about p{color:#c9bfbb;line-height:1.9;font-size:15px;max-width:570px;margin:0}.socials{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.social-link{display:inline-flex;align-items:center;justify-content:center;min-width:145px;padding:15px 20px;border:1px solid #8e747b;color:var(--paper);font-size:10px;letter-spacing:.2em;text-transform:uppercase;transition:background .2s,color .2s,border-color .2s}.social-link:hover{background:var(--paper);color:var(--bg);border-color:var(--paper)}
+    footer{padding:35px 8vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:#a99b97;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+    @media(max-width:650px){.top{padding:20px 6vw}.brand{font-size:20px}.nav{gap:13px;font-size:9px}.hero{min-height:730px;padding:120px 7vw 85px;background-position:55% center}section{padding:70px 7vw}.grid{grid-template-columns:1fr;gap:34px}.work:nth-child(n) .thumb{aspect-ratio:4/5}.about{grid-template-columns:1fr;gap:25px}footer{padding:28px 7vw;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#">ELYSIAN</a>
+    <nav class="nav"><a href="#works">Работы</a><a href="#about">Обо мне</a><a href="https://t.me/elysiandes" target="_blank" rel="noopener noreferrer">Telegram ↗</a><a href="https://max.ru/channel_elysian" target="_blank" rel="noopener noreferrer">MAX ↗</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">Личное портфолио · Визуальный дизайн · 2026</div>
+        <h1>ELYSIAN</h1>
+        <p class="intro">Создаю визуальные миры, в которых соединяются графический дизайн, атмосфера и внимание к деталям. Каждый проект — отдельная история.</p>
+        <a class="cta" href="#works">Смотреть мои работы&nbsp; ↗</a>
+      </div>
+    </section>
+    <section id="works">
+      <div class="section-head">
+        <div><div class="kicker">Избранное · 001—007</div><h2>Мои работы</h2></div>
+        <div class="count">07 проектов</div>
+      </div>
+      <div class="grid">
+        <article class="work"><div class="thumb"><img src="work-01.png" alt="Бежевый школьный editorial-дизайн"></div><div class="work-meta"><div class="work-title">School editorial</div><div class="work-type">Коллаж · Editorial</div></div></article>
+        <article class="work"><div class="thumb"><img src="work-02.png" alt="Чёрно-белый визуальный портрет Elysian"></div><div class="work-meta"><div class="work-title">Elysian</div><div class="work-type">Постер · Портрет</div></div></article>
+        <article class="work"><div class="thumb"><img src="work-03.png" alt="Яркий розово-голубой концепт Goddess"></div><div class="work-meta"><div class="work-title">Goddess</div><div class="work-type">Концепт · Коллаж</div></div></article>
+        <article class="work"><div class="thumb"><img src="work-04.png" alt="Космический тёмный концепт Away"></div><div class="work-meta"><div class="work-title">Away</div><div class="work-type">Постер · Атмосфера</div></div></article>
+        <article class="work"><div class="thumb"><img src="work-05.webp" alt="Нежно-розовый концепт Monstiez"></div><div class="work-meta"><div class="work-title">Monstiez</div><div class="work-type">Групповой концепт</div></div></article>
+        <article class="work"><div class="thumb"><img src="work-06.webp" alt="Яркий неоновый Sonic-концепт"></div><div class="work-meta"><div class="work-title">PELAGIA</div><div class="work-type">Постер · Pop-art</div></div></article>
+        <article class="work"><div class="thumb"><img src="work-07.webp" alt="Монохромный концепт You are my angel"></div><div class="work-meta"><div class="work-title">You are my angel</div><div class="work-type">Editorial · Коллаж</div></div></article>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div><div class="kicker">Немного обо мне</div><h2>Визуал —<br>это чувство.</h2></div>
+      <div><p>Привет! Это моё творческое пространство ELYSIAN. Здесь собраны мои графические работы, постеры, коллажи и визуальные концепции. Портфолио будет постепенно пополняться новыми проектами.</p><div class="socials"><a class="social-link" href="https://t.me/elysiandes" target="_blank" rel="noopener noreferrer">Telegram ↗</a><a class="social-link" href="https://max.ru/channel_elysian" target="_blank" rel="noopener noreferrer">MAX ↗</a></div></div>
+    </section>
+  </main>
+  <footer><span>ELYSIAN · Портфолио</span><span>Создано с вниманием к деталям · 2026</span></footer>
+</body>
+</html>
